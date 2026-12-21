@@ -22,43 +22,43 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || (n%100>=11 && n%100<=14)? 2 : 3);\n"
 
 msgid "Cleaning apt ..."
-msgstr ""
+msgstr "Очистка apt ..."
 
 msgid "Cleaning apt and resetting repos ..."
-msgstr ""
+msgstr "Очистка apt и сброс репозиториев ..."
 
 msgid "Disable backports"
-msgstr ""
+msgstr "Отключить backports"
 
 msgid "Disabling backports ..."
-msgstr ""
+msgstr "Отключение backports ..."
 
 msgid "Docker Wiki"
-msgstr ""
+msgstr "Вики Docker"
 
 msgid "Docker repo"
-msgstr ""
+msgstr "Репозиторий Docker"
 
 msgid "Enable backports"
-msgstr ""
+msgstr "Включить backports"
 
 msgid "Enabling backports ..."
-msgstr ""
+msgstr "Включение backports ..."
 
 msgid "Go to the Docker Wiki link below for more info"
-msgstr ""
+msgstr "Подробности см. по ссылке на вики Docker ниже"
 
 msgid "Updated omv-extras settings."
-msgstr ""
+msgstr "Настройки omv-extras обновлены."
 
 msgid "Wiki"
-msgstr ""
+msgstr "Вики"
 
 msgid "apt clean"
 msgstr "apt clean"
 
 msgid "apt clean repos"
-msgstr ""
+msgstr "apt clean repos"
 
 msgid "omv-extras"
-msgstr ""
+msgstr "omv-extras"

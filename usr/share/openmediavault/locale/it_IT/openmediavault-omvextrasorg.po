@@ -25,40 +25,40 @@ msgid "Cleaning apt ..."
 msgstr "Sto ripulendo apt ..."
 
 msgid "Cleaning apt and resetting repos ..."
-msgstr ""
+msgstr "Pulizia di apt e ripristino dei repository in corso..."
 
 msgid "Disable backports"
-msgstr ""
+msgstr "Disabilita i backports"
 
 msgid "Disabling backports ..."
-msgstr ""
+msgstr "Disattivazione dei backports in corso..."
 
 msgid "Docker Wiki"
-msgstr ""
+msgstr "Wiki di Docker"
 
 msgid "Docker repo"
-msgstr ""
+msgstr "Repository Docker"
 
 msgid "Enable backports"
-msgstr ""
+msgstr "Abilita i backports"
 
 msgid "Enabling backports ..."
-msgstr ""
+msgstr "Attivazione dei backports in corso..."
 
 msgid "Go to the Docker Wiki link below for more info"
-msgstr ""
+msgstr "Visita il link alla Wiki di Docker qui sotto per maggiori informazioni"
 
 msgid "Updated omv-extras settings."
-msgstr ""
+msgstr "Impostazioni di omv-extras aggiornate."
 
 msgid "Wiki"
-msgstr ""
+msgstr "Wiki"
 
 msgid "apt clean"
 msgstr "apt clean"
 
 msgid "apt clean repos"
-msgstr ""
+msgstr "Pulizia repository apt"
 
 msgid "omv-extras"
 msgstr "omv-extras"
